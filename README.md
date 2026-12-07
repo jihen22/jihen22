@@ -28,17 +28,21 @@ Software engineer with a Master's in Software Engineering (ISIMM, Université de
 AI platform that analyzes organizational culture using NLP and machine learning, with real-time dashboards and a microservices architecture deployed on Azure.
 `Angular` `Spring Boot` `PostgreSQL` `Azure` `Docker` `Elasticsearch` `NLP` `ML`
 
+### [Internship Management Platform](https://github.com/jihen22/internship-management-platform)
+Web platform for managing internships and final-year projects (PFE), with AI features: CV and offer matching, risk indicators, report similarity and anomaly detection.
+`Python` `Django` `Bootstrap` `AI`
+
+### [PriceWatch ML](https://github.com/jihen22/pricewatch-ml)
+Machine learning project for tracking and predicting prices.
+`Python` `Machine Learning`
+
 ### [DevOps Pipeline](https://github.com/jihen22/Automated-MonetaryManagement-DevOps-Pipeline)
 End-to-end Jenkins CI/CD pipeline with automated tests at every stage for an enterprise Java application.
 `Java` `Jenkins` `Docker` `CI/CD`
 
-### [Laravel CRUD Generator](https://github.com/jihen22/CRUDGenerator)
-Code generator that creates CRUD operations from database schemas, cutting setup time by 60%.
-`Laravel` `PHP` `MySQL` `Bootstrap`
-
-### [Employee Manager](https://github.com/jihen22/employeemanagerFront)
-Full-stack employee management system with REST APIs, real-time updates and unit tests.
-`Angular` `Spring Boot` `MySQL` `WebSocket` `Karma`
+### [Portfolio](https://github.com/jihen22/JihenPortfolio) · [Live site](https://jihenportfolio.netlify.app)
+Personal portfolio website with an AI chatbot and smooth animations.
+`Next.js` `TypeScript` `Tailwind CSS`
 
 ---
 
