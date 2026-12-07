@@ -36,10 +36,6 @@ Web platform for managing internships and final-year projects (PFE), with AI fea
 Machine learning project for tracking and predicting prices.
 `Python` `Machine Learning`
 
-### [DevOps Pipeline](https://github.com/jihen22/Automated-MonetaryManagement-DevOps-Pipeline)
-End-to-end Jenkins CI/CD pipeline with automated tests at every stage for an enterprise Java application.
-`Java` `Jenkins` `Docker` `CI/CD`
-
 ### [Portfolio](https://github.com/jihen22/JihenPortfolio) · [Live site](https://jihenportfolio.netlify.app)
 Personal portfolio website with an AI chatbot and smooth animations.
 `Next.js` `TypeScript` `Tailwind CSS`
